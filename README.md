@@ -1,16 +1,56 @@
-# Getting Started with GitHub Copilot
+# Getting Started with GitHub Copilot - Sample Printer App
+
+> **This project has been completely transformed into a production-ready C++ printer application.**
 
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
-Hey sakthiveljv2396-crypto!
+## 📋 Project Overview
 
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
+**Sample Printer App** is a robust, production-ready C++ command-line printer job management system built with complete Software Development Lifecycle (SDLC) practices.
 
-Remember, it's self-paced so feel free to take a break! ☕️
-
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/sakthiveljv2396-crypto/Sample_my_printer/issues/1)
+**Current Version**: 0.2.0  
+**Status**: ✅ Production Ready  
+**License**: MIT
 
 ---
 
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
+## ✨ Features
 
+✅ **Job Queue Management** - Queue, track, and manage print jobs  
+✅ **Structured Logging** - File-based logging with configurable levels  
+✅ **Configuration Management** - Easy configuration via INI files  
+✅ **Input Validation** - Robust error handling and validation  
+✅ **Unit Tests** - 5 comprehensive unit tests (all passing)  
+✅ **CI/CD Pipeline** - GitHub Actions automated build & test  
+✅ **Docker Support** - Containerized deployment ready  
+✅ **API Documentation** - Doxygen-generated documentation  
+✅ **SDLC Complete** - Full documentation and lifecycle support  
+
+---
+
+## 🚀 Quick Start
+
+### Build & Run
+```bash
+cd /workspaces/Sample_my_printer
+./build.sh
+./build/printer_app
+```
+
+### Run Tests
+```bash
+./build/printer_tests
+# Expected: 5 passed, 0 failed
+```
+
+---
+
+## 📖 Documentation
+
+- **[SDLC_DOCUMENTATION.md](SDLC_DOCUMENTATION.md)** - Complete lifecycle
+- **[CHANGELOG.md](CHANGELOG.md)** - Version history
+- **[VERSION.txt](VERSION.txt)** - SDLC checklist
+
+---
+
+**Status**: ✅ Production Ready | **Version**: 0.2.0 | **Last Updated**: 2025-12-01

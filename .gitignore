@@ -1,3 +1,10 @@
+build/
+*.o
+*.obj
+*.exe
+*.log
+/.vscode/
+/.idea/
 *.temp*
 
 # Compiled source #
